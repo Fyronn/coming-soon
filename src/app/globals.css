@@ -3,18 +3,27 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  /* EDİX Palette */
+  --color-antrasit: #1E1F22;
+  --color-performans-kirmizisi: #E10600;
+  --color-metalik-gri: #C9CCD1;
+  --color-beyaz: #FFFFFF;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-brand: var(--color-performans-kirmizisi);
+  --color-anthracite: var(--color-antrasit);
+  --color-metallic: var(--color-metalik-gri);
+  --color-white: var(--color-beyaz);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
+    --background: var(--color-anthracite);
     --foreground: #ededed;
   }
 }
